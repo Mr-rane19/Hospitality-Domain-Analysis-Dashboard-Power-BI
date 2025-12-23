@@ -119,4 +119,6 @@ This page analyzes room categories and customer demand patterns.
 
 ## 👤 Author
 **Soham Rane**  
-Aspiring Data Analyst | Hospitality & Business Intelligence Enthusiast  
+Aspiring Data Analyst | Excel | Power BI | SQL  
+
+🔗 LinkedIn: https://www.linkedin.com/in/soham-rane-967754319
